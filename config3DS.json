@@ -3,7 +3,7 @@
 "intervalo_config_s": 300,
 "histerese": 0.25,
 "sensor1": { "nome": "Sensor 1", "alerta": true, "alto": 20.0, "baixo": 1.0, "offset": 0.0 },
-"sensor2": { "nome": "Sensor 2", "alerta": true, "alto": 20.0, "baixo": 1.0, "offset": 0.0 },
+"sensor2": { "nome": "Sensor 2", "alerta": true, "alto": 20.0, "baixo": 1.0, "offset": 0.4 },
 "sensor3": { "nome": "Sensor 3", "alerta": true, "alto": 20.0, "baixo": 1.0, "offset": 0.0 }
 
 }
